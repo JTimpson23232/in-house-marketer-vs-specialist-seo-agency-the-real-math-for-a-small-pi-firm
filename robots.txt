@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/in-house-marketer-vs-specialist-seo-agency-the-real-math-for-a-small-pi-firm/sitemap.xml
